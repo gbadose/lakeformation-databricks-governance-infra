@@ -1,19 +1,16 @@
-.env
-.csv
-.idea/
-/venv/
-/sample_data/
-/data/
-*.log
-.tfstate.backup
-*.tfstate
-*.tfvars
-*.tfplan
-*.tfstate.*
-*.tfignore
-*.tfvars.json
 # Terraform
 **/.terraform/*
-crash.log
-*.tfplan
+*.tfstate
+*.tfstate.*
 .terragrunt-cache/
+.terraform.lock.hcl
+
+# Python envs
+venv/
+.env/
+.env.*/
+.venv/
+env/
+
+# Sample data
+sample_data/
