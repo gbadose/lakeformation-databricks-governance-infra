@@ -12,3 +12,8 @@
 *.tfstate.*
 *.tfignore
 *.tfvars.json
+# Terraform
+**/.terraform/*
+crash.log
+*.tfplan
+.terragrunt-cache/
