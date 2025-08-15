@@ -1,0 +1,13 @@
+.env
+.csv
+.idea/
+venv/
+sample_data/
+*.log
+.tfstate.backup
+*.tfstate
+*.tfvars
+*.tfplan
+*.tfstate.*
+*.tfignore
+*.tfvars.json
