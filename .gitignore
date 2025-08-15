@@ -1,8 +1,9 @@
 .env
 .csv
 .idea/
-venv/
-sample_data/
+/venv/
+/sample_data/
+/data/
 *.log
 .tfstate.backup
 *.tfstate
